@@ -1,0 +1,8 @@
+.venv/
+data/
+outputs/
+logs/
+vendor/
+checkpoints/
+*.pt
+__pycache__/

@@ -1,0 +1,16 @@
+Model,uncertainty score,AUROC (FP vs TP),AURC,n detections,precision @ matched recall
+Baseline YOLOv8n,confidence (1 - p),0.848,0.1128,32543,0.6795
+Baseline YOLOv8n,vacuity / (1 - max p),0.848,0.1128,32543,0.6795
+Baseline YOLOv8n,class-ambiguity entropy H,0.6509,0.2174,32543,0.6795
+EDL YOLOv8n,confidence (1 - p),0.8495,0.1096,32252,0.6818
+EDL YOLOv8n,vacuity / (1 - max p),0.8405,0.1139,32252,0.6818
+EDL YOLOv8n,class-ambiguity entropy H,0.6766,0.1911,32252,0.6818
+EDL YOLOv8n,low total evidence (-S),0.8405,0.1139,32252,0.6818
+EDL w/o KL,confidence (1 - p),0.8491,0.1135,32760,0.6754
+EDL w/o KL,vacuity / (1 - max p),0.8384,0.1189,32760,0.6754
+EDL w/o KL,class-ambiguity entropy H,0.6537,0.225,32760,0.6754
+EDL w/o KL,low total evidence (-S),0.8384,0.1189,32760,0.6754
+EDL original (v3 impl.),confidence (1 - p),0.8628,0.1219,34163,0.6513
+EDL original (v3 impl.),vacuity / (1 - max p),0.7529,0.1607,34163,0.6513
+EDL original (v3 impl.),class-ambiguity entropy H,0.8578,0.1234,34163,0.6513
+EDL original (v3 impl.),low total evidence (-S),0.7529,0.1607,34163,0.6513

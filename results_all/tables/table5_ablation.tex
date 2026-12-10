@@ -1,0 +1,15 @@
+\begin{table}
+\caption{Table 5. Ablation: baseline vs EDL vs EDL without KL regularisation}
+\label{tab:table5_ablation}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & mAP50 (ID) & mAP50 (Night) & ECE (ID) & ECE (Night) & Mean AUROC & Mean FPR95 & AURC (ID) & FP reduction \% (mean) \\
+Model &  &  &  &  &  &  &  &  \\
+\midrule
+Baseline YOLOv8n & 0.359 & NaN & 0.110 & NaN & NaN & NaN & 0.113 & 25.646 \\
+EDL YOLOv8n & 0.331 & NaN & 0.148 & NaN & NaN & NaN & 0.116 & 26.489 \\
+EDL w/o KL & 0.325 & NaN & 0.129 & NaN & NaN & NaN & 0.131 & 24.458 \\
+EDL original (v3 impl.) & 0.257 & NaN & 0.209 & NaN & NaN & NaN & 0.067 & 9.144 \\
+\bottomrule
+\end{tabular}
+\end{table}

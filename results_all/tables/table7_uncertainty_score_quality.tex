@@ -1,0 +1,30 @@
+\begin{table}
+\caption{Table 7. Do the uncertainty scores separate true from false detections? (ID test, matched-recall thresholds; AURC only comparable within equal 'n detections')}
+\label{tab:table7_uncertainty_score_quality}
+\begin{tabular}{llrrrr}
+\toprule
+ &  & AUROC (FP vs TP) & AURC & n detections & precision @ matched recall \\
+Model & uncertainty score &  &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{Baseline YOLOv8n} & confidence (1 - p) & 0.848 & 0.113 & 32543 & 0.679 \\
+ & vacuity / (1 - max p) & 0.848 & 0.113 & 32543 & 0.679 \\
+ & class-ambiguity entropy H & 0.651 & 0.217 & 32543 & 0.679 \\
+\cline{1-6}
+\multirow[t]{4}{*}{EDL YOLOv8n} & confidence (1 - p) & 0.850 & 0.110 & 32252 & 0.682 \\
+ & vacuity / (1 - max p) & 0.841 & 0.114 & 32252 & 0.682 \\
+ & class-ambiguity entropy H & 0.677 & 0.191 & 32252 & 0.682 \\
+ & low total evidence (-S) & 0.841 & 0.114 & 32252 & 0.682 \\
+\cline{1-6}
+\multirow[t]{4}{*}{EDL w/o KL} & confidence (1 - p) & 0.849 & 0.114 & 32760 & 0.675 \\
+ & vacuity / (1 - max p) & 0.838 & 0.119 & 32760 & 0.675 \\
+ & class-ambiguity entropy H & 0.654 & 0.225 & 32760 & 0.675 \\
+ & low total evidence (-S) & 0.838 & 0.119 & 32760 & 0.675 \\
+\cline{1-6}
+\multirow[t]{4}{*}{EDL original (v3 impl.)} & confidence (1 - p) & 0.863 & 0.122 & 34163 & 0.651 \\
+ & vacuity / (1 - max p) & 0.753 & 0.161 & 34163 & 0.651 \\
+ & class-ambiguity entropy H & 0.858 & 0.123 & 34163 & 0.651 \\
+ & low total evidence (-S) & 0.753 & 0.161 & 34163 & 0.651 \\
+\cline{1-6}
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+{
+ "source": "Kaggle: aayusmaanjain/bdd100k-for-self-driving-cars",
+ "annotation_format": "YOLO txt labels, class names from ALPHABETICAL BDD100K ids (verified by frequency match + crops, see verify_class_map.py)",
+ "usable_images": 22001,
+ "splits": {
+  "train": 9000,
+  "val_sel": 600,
+  "id_test": 3277,
+  "night": 0,
+  "rain": 0
+ },
+ "full_run": true,
+ "seed": 0,
+ "split_fracs": [
+  0.7,
+  0.15,
+  0.15
+ ],
+ "group_split": true
+}

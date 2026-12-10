@@ -1,0 +1,22 @@
+{
+ "id_test (clear-day, held out)": {
+  "supported": true,
+  "detail": "3277 images"
+ },
+ "night OOD (BDD timeofday=night)": {
+  "supported": false,
+  "detail": "unsupported: reliable timeofday metadata missing"
+ },
+ "rain OOD (BDD weather=rainy)": {
+  "supported": false,
+  "detail": "unsupported: reliable weather metadata missing"
+ },
+ "ACDC-Fog OOD (image-level only, no boxes)": {
+  "supported": false,
+  "detail": "skipped: ACDC not attached"
+ },
+ "COCO semantic OOD (image-level only)": {
+  "supported": false,
+  "detail": "skipped: COCO val2017 not attached"
+ }
+}
